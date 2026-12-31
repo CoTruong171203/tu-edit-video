@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.wrangler/
+__pycache__/
+web/xem.js
+du_an/
+thuong_hieu/
+mo_hinh/
+*.env
+.env*
+*.log

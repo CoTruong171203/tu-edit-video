@@ -1,0 +1,81 @@
+{
+ "sfx": {
+  "gc_giot": {
+   "tep": "gc_giot.mp3",
+   "dai": 0.35,
+   "vai": "giọt nước rơi"
+  },
+  "gc_cham": {
+   "tep": "gc_cham.mp3",
+   "dai": 0.8,
+   "vai": "chạm thuỷ tinh, sản phẩm hiện"
+  },
+  "gc_lap_lanh": {
+   "tep": "gc_lap_lanh.mp3",
+   "dai": 1.2,
+   "vai": "ánh sáng lướt qua sản phẩm"
+  },
+  "gc_tach": {
+   "tep": "gc_tach.mp3",
+   "dai": 0.06,
+   "vai": "chữ nhỏ hiện"
+  },
+  "gc_crunch": {
+   "tep": "gc_crunch.mp3",
+   "dai": 0.5,
+   "vai": "kem trào, kem bị gạt"
+  },
+  "gc_impact": {
+   "tep": "gc_impact.mp3",
+   "dai": 0.5,
+   "vai": "va đập trầm khi cắt cảnh tối"
+  },
+  "gc_whoosh": {
+   "tep": "gc_whoosh.mp3",
+   "dai": 0.5,
+   "vai": "lướt nhẹ"
+  }
+ },
+ "nhac": {
+  "gc_em": {
+   "tep": "gc_em.mp3",
+   "dai": 45.0,
+   "bpm": 84,
+   "chat": "ambient gảy đàn, tự tổng hợp",
+   "loi_ti_le": 0.0,
+   "loi_hat": "không"
+  },
+  "gc_house": {
+   "tep": "gc_house.mp3",
+   "dai": 45.0,
+   "bpm": 112,
+   "chat": "house nhẹ, tự tổng hợp",
+   "loi_ti_le": 0.0,
+   "loi_hat": "không"
+  },
+  "gc_tinh": {
+   "tep": "gc_tinh.mp3",
+   "dai": 45.0,
+   "bpm": 72,
+   "chat": "chuông thuỷ tinh thưa, tự tổng hợp",
+   "loi_ti_le": 0.0,
+   "loi_hat": "không"
+  },
+  "gc_groove": {
+   "tep": "gc_groove.mp3",
+   "dai": 45.0,
+   "bpm": 100,
+   "chat": "groove nhẹ, tự tổng hợp",
+   "loi_ti_le": 0.0,
+   "loi_hat": "không"
+  },
+  "gc_dap": {
+   "tep": "gc_dap.mp3",
+   "dai": 45.0,
+   "bpm": 117,
+   "chat": "nhịp đập trầm, tự tổng hợp",
+   "loi_ti_le": 0.0,
+   "loi_hat": "không"
+  }
+ }
+}

@@ -1,0 +1,6 @@
+﻿{
+  // Bản web tĩnh, không có máy chủ và không có đăng nhập
+  "name": "tu-edit-video",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./dist" }
+}

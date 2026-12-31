@@ -1,0 +1,527 @@
+{
+ "clip": [
+  {
+   "ten": "01-dung-rieng.mp4",
+   "dai": 5,
+   "co": 2287427
+  },
+  {
+   "ten": "02-can-nhan.mp4",
+   "dai": 4.5,
+   "co": 1853647
+  },
+  {
+   "ten": "03-ket-cau.mp4",
+   "dai": 5,
+   "co": 3315353
+  },
+  {
+   "ten": "04-giot-roi.mp4",
+   "dai": 5,
+   "co": 3057915
+  },
+  {
+   "ten": "05-gel-bot.mp4",
+   "dai": 4.5,
+   "co": 1771799
+  },
+  {
+   "ten": "06-canh-ket.mp4",
+   "dai": 5,
+   "co": 2501722
+  }
+ ],
+ "du_an": [
+  {
+   "phong": [],
+   "chen": [],
+   "lop": [
+    {
+     "kieu": "net_dan",
+     "luc": 0,
+     "den": 0.8
+    }
+   ],
+   "chuyen": [
+    {
+     "kieu": "loe",
+     "luc": 10.6,
+     "dai": 0.5
+    }
+   ],
+   "chu": [
+    {
+     "luc": 11.05,
+     "den": 12.8,
+     "y": 0.055,
+     "dong": [
+      {
+       "chu": "HẠT MẦM",
+       "kieu": "inter",
+       "mau": "den",
+       "co": 66,
+       "vao": "mo",
+       "dai": 0.5
+      },
+      {
+       "chu": "serum dưỡng tóc",
+       "kieu": "mont",
+       "mau": "den",
+       "co": 34,
+       "vao": "mo",
+       "dai": 0.5,
+       "luc": 11.3
+      }
+     ],
+     "nhom": "ten"
+    }
+   ],
+   "phu_de": [],
+   "the_ten": [],
+   "nhac": [
+    {
+     "file": "gc_tinh",
+     "luc": 0,
+     "den": 9999,
+     "db": -8,
+     "vao": 0.4,
+     "ra": 1.2
+    }
+   ],
+   "sfx": [
+    {
+     "ten": "gc_lap_lanh",
+     "luc": 0.3,
+     "db": -16
+    },
+    {
+     "ten": "gc_cham",
+     "luc": 10.7,
+     "db": -12
+    }
+   ],
+   "phu_de_y": 0.7515,
+   "logo_mau": "khong",
+   "logo_doi": [],
+   "ten": "Serum-tu-dung-mau",
+   "dang": "san_pham",
+   "huong": "lab",
+   "clip": {
+    "c01": {
+     "file": "Cảnh mẫu/01-dung-rieng.mp4",
+     "mau": "eq=saturation=1.00:contrast=0.98:brightness=0.02:gamma=1.03"
+    },
+    "c02": {
+     "file": "Cảnh mẫu/02-can-nhan.mp4",
+     "mau": "eq=saturation=1.00:contrast=0.98:brightness=0.02:gamma=1.03"
+    },
+    "c03": {
+     "file": "Cảnh mẫu/03-ket-cau.mp4",
+     "mau": "eq=saturation=1.00:contrast=0.98:brightness=0.02:gamma=1.03"
+    },
+    "c04": {
+     "file": "Cảnh mẫu/04-giot-roi.mp4",
+     "mau": "eq=saturation=1.00:contrast=0.98:brightness=0.02:gamma=1.03"
+    },
+    "c05": {
+     "file": "Cảnh mẫu/05-gel-bot.mp4",
+     "mau": "eq=saturation=1.00:contrast=0.98:brightness=0.02:gamma=1.03"
+    },
+    "c06": {
+     "file": "Cảnh mẫu/06-canh-ket.mp4",
+     "mau": "eq=saturation=1.00:contrast=0.98:brightness=0.02:gamma=1.03"
+    }
+   },
+   "doan": [
+    {
+     "clip": "c06",
+     "tu": 0,
+     "den": 1.5,
+     "z0": 1,
+     "z1": 1.03,
+     "x": 0.5,
+     "y": 0.5
+    },
+    {
+     "clip": "c02",
+     "tu": 1.5,
+     "den": 2.9,
+     "z0": 1,
+     "z1": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    },
+    {
+     "clip": "c03",
+     "tu": 0.75,
+     "den": 1.65,
+     "z0": 1.05,
+     "z1": 1,
+     "x": 0.5,
+     "y": 0.5
+    },
+    {
+     "clip": "c02",
+     "tu": 3,
+     "den": 4.2,
+     "z0": 1,
+     "z1": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    },
+    {
+     "clip": "c04",
+     "tu": 3,
+     "den": 4.7,
+     "z0": 1.05,
+     "z1": 1,
+     "x": 0.5,
+     "y": 0.5
+    },
+    {
+     "clip": "c05",
+     "tu": 3,
+     "den": 4.2,
+     "z0": 1,
+     "z1": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    },
+    {
+     "clip": "c03",
+     "tu": 2.25,
+     "den": 3.45,
+     "z0": 1.05,
+     "z1": 1,
+     "x": 0.5,
+     "y": 0.5
+    },
+    {
+     "clip": "c06",
+     "tu": 2.75,
+     "den": 4.25,
+     "z0": 1,
+     "z1": 1.05,
+     "x": 0.5,
+     "y": 0.5
+    },
+    {
+     "clip": "c01",
+     "tu": 2.5,
+     "den": 4.8,
+     "z0": 1.03,
+     "z1": 1,
+     "x": 0.5,
+     "y": 0.5
+    }
+   ],
+   "tieng_goc": false,
+   "ket": "mo_den",
+   "lufs": -14,
+   "ly_do": {
+    "huong": "Phong cách trắng xám, tối giản: nền sáng 88%, đậm màu 22%",
+    "canh": [
+     "giây 0.0: 06-canh-ket.mp4 từ giây 0.0",
+     "giây 1.5: 02-can-nhan.mp4 từ giây 1.5",
+     "giây 2.9: 03-ket-cau.mp4 từ giây 0.8",
+     "giây 3.8: 02-can-nhan.mp4 từ giây 3.0",
+     "giây 5.0: 04-giot-roi.mp4 từ giây 3.0",
+     "giây 6.7: 05-gel-bot.mp4 từ giây 3.0",
+     "giây 7.9: 03-ket-cau.mp4 từ giây 2.3",
+     "giây 9.1: 06-canh-ket.mp4 từ giây 2.8",
+     "giây 10.6: 01-dung-rieng.mp4 từ giây 2.5"
+    ],
+    "nhac": "nhạc không lời, tự tổng hợp"
+   }
+  },
+  {
+   "ten": "Hieu-ung-chu-mau",
+   "dang": "promotion",
+   "huong": "mẫu hiệu ứng",
+   "tieng_goc": false,
+   "ket": "ho_den",
+   "lufs": -12,
+   "phu_de_y": 0.86,
+   "logo_mau": "khong",
+   "logo_doi": [],
+   "the_ten": [],
+   "clip": {
+    "a": {
+     "file": "Cảnh mẫu/06-canh-ket.mp4",
+     "mau": "eq=saturation=1.05:contrast=1.03:brightness=0:gamma=0.98"
+    },
+    "b": {
+     "file": "Cảnh mẫu/03-ket-cau.mp4",
+     "mau": "eq=saturation=1.05:contrast=1.03:brightness=0:gamma=0.98"
+    },
+    "c": {
+     "file": "Cảnh mẫu/04-giot-roi.mp4",
+     "mau": "eq=saturation=1.05:contrast=1.03:brightness=0:gamma=0.98"
+    },
+    "d": {
+     "file": "Cảnh mẫu/05-gel-bot.mp4",
+     "mau": "eq=saturation=1.05:contrast=1.03:brightness=0:gamma=0.98"
+    },
+    "e": {
+     "file": "Cảnh mẫu/01-dung-rieng.mp4",
+     "mau": "eq=saturation=1.05:contrast=1.03:brightness=0:gamma=0.98"
+    },
+    "f": {
+     "file": "Cảnh mẫu/02-can-nhan.mp4",
+     "mau": "eq=saturation=1.05:contrast=1.03:brightness=0:gamma=0.98"
+    }
+   },
+   "doan": [
+    {
+     "clip": "a",
+     "tu": 0,
+     "den": 2.8,
+     "z0": 1,
+     "z1": 1.06,
+     "x": 0.5,
+     "y": 0.4
+    },
+    {
+     "clip": "b",
+     "tu": 0.5,
+     "den": 3.3,
+     "z0": 1.05,
+     "z1": 1,
+     "x": 0.5,
+     "y": 0.4
+    },
+    {
+     "clip": "c",
+     "tu": 0.4,
+     "den": 3.8,
+     "z0": 1,
+     "z1": 1.04,
+     "x": 0.5,
+     "y": 0.4
+    },
+    {
+     "clip": "d",
+     "tu": 0.5,
+     "den": 3.3,
+     "z0": 1,
+     "z1": 1.08,
+     "x": 0.5,
+     "y": 0.4
+    },
+    {
+     "clip": "e",
+     "tu": 0.6,
+     "den": 4.6,
+     "z0": 1,
+     "z1": 1.05,
+     "x": 0.5,
+     "y": 0.4
+    }
+   ],
+   "chu": [
+    {
+     "luc": 0.3,
+     "den": 2.6,
+     "y": 0.72,
+     "dong": [
+      {
+       "chu": "TÓC KHÔ XƠ",
+       "kieu": "dung",
+       "mau": "trang",
+       "co": 150,
+       "vao": "va_cham"
+      },
+      {
+       "chu": "thử cách này nhé",
+       "kieu": "viet",
+       "mau": "vang",
+       "co": 96,
+       "vao": "quet",
+       "luc": 1.2
+      }
+     ]
+    },
+    {
+     "luc": 3.3,
+     "den": 5.4,
+     "y": 0.5,
+     "dong": [
+      {
+       "chu": "KẾT CẤU",
+       "kieu": "nghieng",
+       "mau": "vang",
+       "co": 170,
+       "vao": "bat_len"
+      },
+      {
+       "chu": "mịn như kem tươi",
+       "kieu": "phu_de",
+       "mau": "trang",
+       "co": 72,
+       "vao": "truot_len",
+       "luc": 3.8
+      }
+     ]
+    },
+    {
+     "luc": 6.4,
+     "den": 8.7,
+     "y": 0.2,
+     "dong": [
+      {
+       "chu": "MỖI TỐI 3 GIỌT",
+       "kieu": "dung_nghieng",
+       "mau": "trang",
+       "co": 128,
+       "vao": "lap_lanh"
+      }
+     ]
+    },
+    {
+     "luc": 9.5,
+     "den": 11.5,
+     "y": 0.5,
+     "dong": [
+      {
+       "chu": "KHÔNG BẾT DÍNH",
+       "kieu": "dung",
+       "mau": "vang",
+       "co": 138,
+       "vao": "khoi",
+       "ra": "vo_vun"
+      }
+     ]
+    },
+    {
+     "luc": 12.6,
+     "den": 15,
+     "y": 0.1,
+     "dong": [
+      {
+       "chu": "NHẮN TIN NGAY",
+       "kieu": "nghieng",
+       "mau": "vang",
+       "co": 160,
+       "vao": "phong_to"
+      },
+      {
+       "chu": "bấm vào chữ này để sửa",
+       "kieu": "viet",
+       "mau": "trang",
+       "co": 84,
+       "vao": "quet",
+       "luc": 13.2
+      }
+     ]
+    }
+   ],
+   "phu_de": [
+    [
+     5.8,
+     "nhỏ vào lòng bàn tay"
+    ],
+    [
+     7.1,
+     "xoa đều *phần đuôi tóc*"
+    ],
+    [
+     8.9,
+     ""
+    ]
+   ],
+   "chen": [
+    {
+     "clip": "f",
+     "tu": 1.2,
+     "luc": 10,
+     "den": 11.4,
+     "kieu": "the",
+     "vao": "bat",
+     "ra": "hoa",
+     "y": 0.72,
+     "z0": 1,
+     "z1": 1.08,
+     "vien": true
+    }
+   ],
+   "lop": [],
+   "phong": [
+    {
+     "luc": 1.2,
+     "den": 2.7,
+     "z": 1.12,
+     "x": 0.4,
+     "y": 0.6
+    }
+   ],
+   "chuyen": [
+    {
+     "kieu": "song",
+     "luc": 2.8
+    },
+    {
+     "kieu": "quat",
+     "luc": 5.6
+    },
+    {
+     "kieu": "chay_sang",
+     "luc": 9
+    },
+    {
+     "kieu": "giay",
+     "luc": 11.8
+    }
+   ],
+   "nhac": [
+    {
+     "file": "gc_groove",
+     "luc": 0,
+     "den": 9999,
+     "db": -8,
+     "vao": 0.2,
+     "ra": 0.8
+    }
+   ],
+   "sfx": [
+    {
+     "ten": "gc_impact",
+     "luc": 0.45,
+     "db": -9
+    },
+    {
+     "ten": "gc_whoosh",
+     "luc": 2.7,
+     "db": -8
+    },
+    {
+     "ten": "gc_whoosh",
+     "luc": 5.5,
+     "db": -8
+    },
+    {
+     "ten": "gc_lap_lanh",
+     "luc": 6.4,
+     "db": -12
+    },
+    {
+     "ten": "gc_whoosh",
+     "luc": 8.9,
+     "db": -8
+    },
+    {
+     "ten": "gc_crunch",
+     "luc": 11.8,
+     "db": -9
+    },
+    {
+     "ten": "gc_cham",
+     "luc": 12.6,
+     "db": -10
+    }
+   ],
+   "ly_do": {
+    "mau": "bản mẫu dựng tay để xem các kiểu chữ và chuyển cảnh"
+   }
+  }
+ ]
+}

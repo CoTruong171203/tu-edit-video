@@ -1,0 +1,222 @@
+{
+ "so_clip": 21,
+ "nhom": {
+  "customer": {
+   "so_clip": 10,
+   "nguon": [
+    "mẫu 01",
+    "mẫu 03",
+    "mẫu 09",
+    "mẫu 10",
+    "mẫu 12",
+    "mẫu 13",
+    "mẫu 14",
+    "mẫu 18",
+    "mẫu 19",
+    "mẫu 21"
+   ],
+   "so_lieu": {
+    "nhip_hinh": {
+     "ten": "Đổi hình hoặc chữ mỗi (giây)",
+     "tu": 2.35,
+     "giua": 2.85,
+     "den": 4.2,
+     "so_clip": 10
+    },
+    "canh_giua": {
+     "ten": "Độ dài cảnh ở giữa (giây)",
+     "tu": 2.42,
+     "giua": 3.77,
+     "den": 4.6,
+     "so_clip": 10
+    },
+    "canh_dau": {
+     "ten": "Cảnh đầu dài (giây)",
+     "tu": 3.93,
+     "giua": 5.13,
+     "den": 7.26,
+     "so_clip": 10
+    },
+    "ti_le_chuyen_mem": {
+     "ten": "Tỉ lệ chuyển cảnh mềm",
+     "tu": 0.1,
+     "giua": 0.15,
+     "den": 0.19,
+     "so_clip": 10
+    },
+    "chu_phu": {
+     "ten": "Phần thời lượng có chữ",
+     "tu": 0.16,
+     "giua": 0.3,
+     "den": 0.68,
+     "so_clip": 10
+    },
+    "chu_dau": {
+     "ten": "Chữ đầu tiên hiện lúc (giây)",
+     "tu": 0.32,
+     "giua": 4.3,
+     "den": 11.72,
+     "so_clip": 10
+    },
+    "chu_y": {
+     "ten": "Vị trí chữ (0 đỉnh, 1 đáy)",
+     "tu": 0.22,
+     "giua": 0.3,
+     "den": 0.42,
+     "so_clip": 9
+    },
+    "bpm": {
+     "ten": "Nhịp nhạc (BPM)",
+     "tu": 97.08,
+     "giua": 105.1,
+     "den": 120.12,
+     "so_clip": 10
+    },
+    "cat_theo_nhac": {
+     "ten": "Mức cắt theo nhạc",
+     "tu": 0.0,
+     "giua": 0.06,
+     "den": 0.17,
+     "so_clip": 10
+    },
+    "lang_giu_lai": {
+     "ten": "Khoảng lặng giữ lại (giây)",
+     "tu": 0.0,
+     "giua": 0.09,
+     "den": 0.14,
+     "so_clip": 10
+    },
+    "tu_moi_giay": {
+     "ten": "Tốc độ nói (từ/giây)",
+     "tu": 3.77,
+     "giua": 4.18,
+     "den": 4.28,
+     "so_clip": 10
+    },
+    "dai": {
+     "ten": "Thời lượng (giây)",
+     "tu": 81.3,
+     "giua": 99.21,
+     "den": 135.95,
+     "so_clip": 10
+    },
+    "lufs": {
+     "ten": "Độ to (LUFS)",
+     "tu": -11.44,
+     "giua": -9.3,
+     "den": -8.66,
+     "so_clip": 10
+    }
+   }
+  },
+  "promotion": {
+   "so_clip": 11,
+   "nguon": [
+    "mẫu 02",
+    "mẫu 04",
+    "mẫu 05",
+    "mẫu 06",
+    "mẫu 07",
+    "mẫu 08",
+    "mẫu 11",
+    "mẫu 15",
+    "mẫu 16",
+    "mẫu 17",
+    "mẫu 20"
+   ],
+   "so_lieu": {
+    "nhip_hinh": {
+     "ten": "Đổi hình hoặc chữ mỗi (giây)",
+     "tu": 1.53,
+     "giua": 1.93,
+     "den": 2.6,
+     "so_clip": 11
+    },
+    "canh_giua": {
+     "ten": "Độ dài cảnh ở giữa (giây)",
+     "tu": 2.8,
+     "giua": 3.53,
+     "den": 8.02,
+     "so_clip": 11
+    },
+    "canh_dau": {
+     "ten": "Cảnh đầu dài (giây)",
+     "tu": 4.4,
+     "giua": 7.7,
+     "den": 10.07,
+     "so_clip": 11
+    },
+    "ti_le_chuyen_mem": {
+     "ten": "Tỉ lệ chuyển cảnh mềm",
+     "tu": 0.07,
+     "giua": 0.17,
+     "den": 0.33,
+     "so_clip": 11
+    },
+    "chu_phu": {
+     "ten": "Phần thời lượng có chữ",
+     "tu": 0.21,
+     "giua": 0.6,
+     "den": 0.88,
+     "so_clip": 11
+    },
+    "chu_dau": {
+     "ten": "Chữ đầu tiên hiện lúc (giây)",
+     "tu": 0.0,
+     "giua": 0.0,
+     "den": 2.4,
+     "so_clip": 11
+    },
+    "chu_y": {
+     "ten": "Vị trí chữ (0 đỉnh, 1 đáy)",
+     "tu": 0.33,
+     "giua": 0.36,
+     "den": 0.55,
+     "so_clip": 11
+    },
+    "bpm": {
+     "ten": "Nhịp nhạc (BPM)",
+     "tu": 93.7,
+     "giua": 110.7,
+     "den": 118.9,
+     "so_clip": 11
+    },
+    "cat_theo_nhac": {
+     "ten": "Mức cắt theo nhạc",
+     "tu": 0.0,
+     "giua": 0.05,
+     "den": 0.27,
+     "so_clip": 11
+    },
+    "lang_giu_lai": {
+     "ten": "Khoảng lặng giữ lại (giây)",
+     "tu": 0.0,
+     "giua": 0.0,
+     "den": 0.12,
+     "so_clip": 11
+    },
+    "tu_moi_giay": {
+     "ten": "Tốc độ nói (từ/giây)",
+     "tu": 4.03,
+     "giua": 4.22,
+     "den": 4.4,
+     "so_clip": 11
+    },
+    "dai": {
+     "ten": "Thời lượng (giây)",
+     "tu": 63.97,
+     "giua": 72.38,
+     "den": 79.62,
+     "so_clip": 11
+    },
+    "lufs": {
+     "ten": "Độ to (LUFS)",
+     "tu": -8.8,
+     "giua": -7.9,
+     "den": -7.2,
+     "so_clip": 11
+    }
+   }
+  }
+ }
+}
